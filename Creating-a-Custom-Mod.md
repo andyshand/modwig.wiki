@@ -77,7 +77,7 @@ Mod.registerAction({
 
 When the user turns your mod on or off, it can take some time to refresh the controller script and for Bitwig to pick it up, interrupting creative flow. In which case, you may prefer to keep your mod loaded but handle the "disabled" state within your own logic. To do so, there are two steps:
 
-1. Add the `@noreload` tag to the comment section at the top of the file
+1. Add the `@noReload` tag to the comment section at the top of the file
 2. Add a check for `Mod.enabled` at relevant sections in your mod code
 
 _This is only relevant for Bitwig-side scripts._
