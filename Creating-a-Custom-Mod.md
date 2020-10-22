@@ -47,7 +47,32 @@ Mod.registerAction({
 })
 
 ```
+## Running Other Actions (Macros)
 
+You can reuse built-in actions or actions other mods by using `Mod.runAction("the-action-id")`. You can use this to create simple "macro" scripts, like this one that adds an EQ to the current track.
+
+```javascript
+/**
+ * @name My Macros
+ * @id my-macros
+ */
+
+Mod.registerAction({
+    title: "Add EQ",
+    defaultSetting: {   
+        keys: ["Meta", "Shift", "E"]
+    },
+    action: () => {
+        Mod.runAction("insertDeviceAtEnd")
+        Keyboard.keyPress('E')
+        Keyboard.keyPress('Q')
+        Mod.runAction("selectBrowserTab1")
+        Mod.runAction("clearBrowserFilters")
+        Mod.runAction("confirmBrowser")
+    }
+})
+
+```
 ## Mod activation/deactivation
 
 When the user turns your mod on or off, it can take some time to refresh the controller script and for Bitwig to pick it up, interrupting creative flow. In which case, you may prefer to keep your mod loaded but handle the "disabled" state within your own logic. To do so, there are two steps:
