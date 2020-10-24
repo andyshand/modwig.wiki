@@ -29,7 +29,7 @@ If your mod has the same id as one of the built-in mods, it will override its fu
 
 Bitwig-side and Modwig-side scripts intended to work together should use the same header.
 
-## Registering Actions
+## Registering Actions (Not Yet Supported)
 
 Mods can register "actions" - additional routines that can be assigned to keyboard shortcuts within the Modwig UI. To do so, add the following in your Modwig-side script:
 
@@ -47,7 +47,7 @@ Mod.registerAction({
 })
 
 ```
-## Running Other Actions (Macros)
+## Running Other Actions (Not Yet Supported)
 
 You can reuse built-in actions or actions other mods by using `Mod.runAction("the-action-id")`. You can use this to create simple "macro" scripts, like this one that adds an EQ to the current track.
 
