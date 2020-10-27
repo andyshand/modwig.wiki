@@ -29,7 +29,7 @@ If your mod has the same id as one of the built-in mods, it will override its fu
 
 Bitwig-side and Modwig-side scripts intended to work together should use the same header.
 
-## Registering Actions (Not Yet Supported)
+## Registering Actions
 
 Mods can register "actions" - additional routines that can be assigned to keyboard shortcuts within the Modwig UI. To do so, add the following in your Modwig-side script:
 
