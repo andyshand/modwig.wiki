@@ -37,6 +37,7 @@ Mods can register "actions" - additional routines that can be assigned to keyboa
 Mod.registerAction({
     title: "Create instant banger",
     id: "must-be-unique",
+    category: "global",
     description: "", // optional
     defaultSetting: { // optional
         // The default or "recommended" shortcut for your action
