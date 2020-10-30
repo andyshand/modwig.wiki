@@ -12,7 +12,7 @@ Contents
 
 Modwig mods add to the core modwig functionality by adding extra shortcuts and features using simple Javascript scripts. They can be individually enabled/disabled in preferences (disabled by default).
 
-Mods are stored under your `<Your Bitwig User Library>/Modwig/Mods`. Modwig will watch this folder for changes and refresh the controller script as necessary to inject code.
+Mods are stored under your `<Your Bitwig User Library>/Modwig/Mods`. Modwig will watch this folder for changes and refresh the controller script as necessary to inject code. The [default-mods](https://github.com/andyshand/modwig/tree/master/extra-resources/default-mods) folder is also monitored, but should not be used to store user-defined mods as it will be replaced whenever you download a new modwig version.
 
 Mods come in two types - Modwig-side (`*.js`) and Bitwig-side (`*.bitwig.js`). These are basically equivalent to client and server-side respectively. It is possible for a mod to use both types of script, and use them to communicate with one and other.
 
