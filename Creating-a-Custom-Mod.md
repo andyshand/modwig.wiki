@@ -1,3 +1,13 @@
+Contents
+
+- [What are mods?](#what-are-mods)
+- [Mod header comment](#mod-header-comment)
+- [Registering Actions](#registering-actions)
+- [Running Other Actions (Not Yet Supported)](#running-other-actions-not-yet-supported)
+- [Mod activation/deactivation](#mod-activationdeactivation)
+- [Saving/loading Data](#savingloading-data)
+- [API Documentation](#api-documentation)
+
 ## What are mods?
 
 Mods are stored under your `<Your Bitwig User Library>/Modwig/Mods`. Modwig will watch this folder for changes and refresh the controller script as necessary to inject code.
@@ -83,6 +93,18 @@ When the user turns your mod on or off, it can take some time to refresh the con
 2. Add a check for `Mod.enabled` at relevant sections in your mod code
 
 _This is only relevant for Bitwig-side scripts._
+
+## Saving/loading data
+
+You can associate data with the currently selected track in Bitwig using the following functions on the `Db` object. These will be persisted between runs. Note that we use the track name internally to uniquely identify tracks, so renaming tracks will lose data. Not the best solution - but Bitwig doesn't provide a unique id (afaik?).
+
+```javascript
+const mySaveData = { myField: true }
+await Db.setCurrentTrackData(mySaveData)
+const { myField } = await Db.getCurrentTrackData()
+```
+
+Get and set the data associated with a specific named track using `Db.getTrackData(trackName)` and  `Db.setTrackData(trackName, data)`.
 
 ## API Documentation
 
