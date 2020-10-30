@@ -10,15 +10,15 @@ Contents
 
 ## What are mods?
 
+Modwig mods add to the core modwig functionality by adding extra shortcuts and features using simple Javascript scripts. They can be individually enabled/disabled in preferences (disabled by default).
+
 Mods are stored under your `<Your Bitwig User Library>/Modwig/Mods`. Modwig will watch this folder for changes and refresh the controller script as necessary to inject code.
 
-Mods are written in Javascript and come in two types - Modwig-side (`*.js`) and Bitwig-side (`*.bitwig.js`). These are basically equivalent to client and server-side respectively. 
+Mods come in two types - Modwig-side (`*.js`) and Bitwig-side (`*.bitwig.js`). These are basically equivalent to client and server-side respectively. It is possible for a mod to use both types of script, and use them to communicate with one and other.
 
 Modwig-side scripts are run as part of the electron app and can be used to monitor keyboard & mouse events, among other things. If you want to add your own assignable "actions" as part of your mod, these can be registered here too.
 
 Bitwig-side scripts are injected into the controller script and have access to all of the standard Bitwig API. These can be used to add features that require access to the Bitwig API. There is also a custom, simplified API available.
-
-It is possible for a mod to use both types of script, and use them to communicate with each other.
 
 ## Mod header comment
 
